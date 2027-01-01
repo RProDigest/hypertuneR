@@ -1,0 +1,25 @@
+Package: hypertuneR
+Title: Tune Model Settings That Learn from Earlier Trials
+Version: 0.1.0
+Authors@R: person("Mubanga", "Nsofu", role = c("aut", "cre", "cph"), email = "RProDigest@protonmail.com")
+Description: Searches for good settings of any R function with the
+    tree-structured Parzen estimator of Bergstra and others (2011)
+    <https://papers.nips.cc/paper/4443-algorithms-for-hyper-parameter-optimization>,
+    which uses the trials so far to choose the next one. Trials that fall
+    behind can be stopped early, search spaces can depend on earlier choices, and
+    a study can be saved and resumed. Modelled on the 'Python' package 'Optuna'
+    <https://optuna.org>, but written in R, with no 'Python' needed. Also tunes
+    the models and pipelines of 'sklearnR'.
+License: GPL-3
+Language: en-GB
+Copyright: see inst/COPYRIGHTS
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 4.1)
+Imports: parallel, stats, utils
+Suggests: generics, ggplot2, randomForest, sklearnR, testthat (>= 3.0.0), tibble
+Remotes: RProDigest/sklearnR
+Config/testthat/edition: 3
+URL: https://github.com/RProDigest/hypertuneR
+BugReports: https://github.com/RProDigest/hypertuneR/issues
+RoxygenNote: 7.3.1
